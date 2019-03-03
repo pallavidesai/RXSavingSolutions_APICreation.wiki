@@ -66,6 +66,8 @@ Step 7: API will return JSON. I then display it in view using {}
 
 ![](https://github.com/pallavidesai/RXSavingSolutions_APICreation/blob/master/Documents/angularAPI.JPG)
 
+![](https://github.com/pallavidesai/RXSavingSolutions_APICreation/blob/master/Documents/guiResult.JPG)
+
 ## Improvements
 
 * I could include google maps to give directions to user.
