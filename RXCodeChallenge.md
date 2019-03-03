@@ -34,6 +34,49 @@
 
 ![](https://github.com/pallavidesai/RXSavingSolutions_APICreation/blob/master/Documents/guiResult.JPG)
 
+## Approach
+
+Step 1 : Imported given CSV file into my mlab.
+
+![](https://github.com/pallavidesai/RXSavingSolutions_APICreation/blob/master/Documents/mlab.JPG)
+
+Step 2 : Created package.json file and installed it.This will install all dependencies
+
+![](https://github.com/pallavidesai/RXSavingSolutions_APICreation/blob/master/Documents/package.JPG)
+
+Step 3 : Created server.js and started express server and start listening to port 5000
+
+![](https://github.com/pallavidesai/RXSavingSolutions_APICreation/blob/master/Documents/server.JPG)
+
+Step 4 :  Set request handlers using .get(). The callback accepts one parameter. This contains latitude and longitude separated by comma. The res is the response body and it will return json data which contains names, address and distance in miles of pharmacy.
+
+![](https://github.com/pallavidesai/RXSavingSolutions_APICreation/blob/master/Documents/app.get.JPG)
+
+Step 6 : Calculate distance using Haversine formula. 
+
+Step 5 : Create front end using HTML5, CSS3 and Bootstrap. And initialize angular app and module.
+
+![](https://github.com/pallavidesai/RXSavingSolutions_APICreation/blob/master/Documents/html.JPG)
+
+Step 6 : Get longitude and latitude values from text box using ng-model and pass it to API.
+
+![](https://github.com/pallavidesai/RXSavingSolutions_APICreation/blob/master/Documents/angularAPI.JPG)
+
+Step 7: API will return JSON. I then display it in view using {}
+
+![](https://github.com/pallavidesai/RXSavingSolutions_APICreation/blob/master/Documents/angularAPI.JPG)
+
+## Improvements
+
+* I could include google maps to give directions to user.
+* I could check for valid latitude and longitude.
+
+## References: 
+
+* https://docs.mlab.com/connecting/
+* https://hackernoon.com/19-things-i-learnt-reading-the-nodejs-docs-8a2dcc7f307f
+* https://www.w3schools.com/angular/angular_modules.asp
+* https://stackoverflow.com/questions/27928/calculate-distance-between-two-latitude-longitude-points-haversine-formula
 
 
 
