@@ -2,7 +2,6 @@
 
 Submitted by : Pallavi Desai
 
-***
 This document contains 
 
 1. Objective
@@ -13,6 +12,8 @@ This document contains
 6. Testing
 7. Improvement 
 8. References
+
+***
 
 ## Objective 
 
@@ -93,7 +94,7 @@ Step 7: API will return JSON. I then display it in view using {}
 
 * I could include google maps to give directions to user.
 * I could check for valid latitude and longitude.
-* I could use server-less architecture for scalability.  
+* I could use server-less architecture for scalability. Because number of concurrent requests our API can handle is now limited by processing power of machine where it is deployed. If we run it on cloud you can scale it to handle increasing load.
 
 ## References: 
 
