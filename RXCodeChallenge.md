@@ -68,6 +68,13 @@ Step 7: API will return JSON. I then display it in view using {}
 
 ![](https://github.com/pallavidesai/RXSavingSolutions_APICreation/blob/master/Documents/guiResult.JPG)
 
+## Testing
+
+* Did manual testing.
+* Calculated manually using Haversine formula.
+* Compared with the result of API.
+* Performed 10 tests and all tests passes.
+
 ## Improvements
 
 * I could include google maps to give directions to user.
