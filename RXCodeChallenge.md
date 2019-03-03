@@ -1,5 +1,19 @@
 # Rx Savings Solutions Backend Developer Code Challenge
 
+Submitted by : Pallavi Desai
+
+***
+This document contains 
+
+1. Objective
+2. Technologies used
+3. How to execute application 
+4. Input/ Output
+5. Approach
+6. Testing
+7. Improvement 
+8. References
+
 ## Objective 
 
 * Create a very basic API
@@ -79,6 +93,7 @@ Step 7: API will return JSON. I then display it in view using {}
 
 * I could include google maps to give directions to user.
 * I could check for valid latitude and longitude.
+* I could use server-less architecture for scalability.  
 
 ## References: 
 
